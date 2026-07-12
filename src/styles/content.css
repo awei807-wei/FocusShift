@@ -1,0 +1,183 @@
+.content-stack {
+  min-height: 140px;
+}
+
+.results-scroller {
+  background: transparent;
+  border: none;
+}
+
+list.window-list {
+  padding: 0;
+  color: @zen_snow;
+  background: @zen_ink;
+  border: 1px solid @zen_mist;
+  border-radius: 2px;
+}
+
+row.window-row {
+  margin: 0;
+  padding: 0;
+  color: @zen_snow;
+  background: @zen_ink;
+  border-bottom: 1px solid @zen_mist;
+  border-radius: 0;
+  transition: 150ms ease;
+}
+
+row.window-row:last-child {
+  border-bottom-color: transparent;
+}
+
+row.window-row:hover {
+  background: @zen_stone;
+}
+
+row.window-row:selected,
+row.window-row:selected:hover {
+  color: @zen_pure;
+  background: @zen_stone;
+}
+
+row.window-row:focus {
+  color: @zen_pure;
+  background: @zen_stone;
+  box-shadow: inset 0 0 0 1px @zen_accent;
+}
+
+.window-row-content {
+  padding: 11px 13px 11px 0;
+}
+
+.rank-slot {
+  min-width: 38px;
+  padding-right: 9px;
+  border-right: 1px solid @zen_mist;
+}
+
+.rank-label {
+  color: @zen_ash;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+row.recent-first .rank-label,
+row.recent-first .time-label {
+  color: @zen_accent;
+}
+
+row.recent-near .rank-label {
+  color: @zen_smoke;
+}
+
+row.window-row:selected .rank-slot,
+row.window-row:focus .rank-slot {
+  border-right-color: @zen_ash;
+}
+
+.window-icon {
+  min-width: 20px;
+  min-height: 20px;
+  color: @zen_smoke;
+}
+
+row.window-row:selected .window-icon,
+row.window-row:focus .window-icon {
+  color: @zen_accent;
+}
+
+.window-title {
+  color: @zen_snow;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+row.window-row:selected .window-title,
+row.window-row:focus .window-title {
+  color: @zen_pure;
+}
+
+.time-label {
+  color: @zen_cloud;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.meta-label {
+  color: @zen_cloud;
+  font-size: 11px;
+  font-feature-settings: "tnum";
+}
+
+.message-view {
+  padding: 40px 26px;
+}
+
+.message-icon {
+  min-width: 32px;
+  min-height: 32px;
+  color: @zen_smoke;
+  margin-bottom: 3px;
+}
+
+.error-view .message-icon,
+.error-view .message-title {
+  color: @zen_danger;
+}
+
+.message-title {
+  color: @zen_snow;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.message-detail {
+  color: @zen_cloud;
+  font-size: 12px;
+}
+
+.loading-spinner {
+  color: @zen_accent;
+}
+
+button.retry-button {
+  min-height: 44px;
+  margin-top: 8px;
+  padding: 0 16px;
+  color: @zen_snow;
+  font-weight: 700;
+  background: @zen_stone;
+  border: 1px solid @zen_accent;
+  border-radius: 2px;
+  box-shadow: none;
+}
+
+button.retry-button:hover {
+  color: @zen_pure;
+  background: @zen_accent;
+}
+
+button.retry-button:focus {
+  color: @zen_pure;
+  border-color: @zen_pure;
+  box-shadow: inset 0 0 0 1px @zen_pure;
+}
+
+button.retry-button:disabled {
+  color: @zen_smoke;
+  background: @zen_ink;
+  border-color: @zen_mist;
+  opacity: 0.58;
+}
+
+.footer-hint {
+  padding-top: 10px;
+  color: @zen_cloud;
+  border-top: 1px solid @zen_mist;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  font-feature-settings: "tnum";
+}

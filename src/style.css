@@ -1,0 +1,128 @@
+@define-color zen_void #080808;
+@define-color zen_ink #101010;
+@define-color zen_stone #1c1c1c;
+@define-color zen_mist #252525;
+@define-color zen_ash #404040;
+@define-color zen_smoke #707070;
+@define-color zen_cloud #999999;
+@define-color zen_snow #d0d0d0;
+@define-color zen_pure #ffffff;
+@define-color zen_accent #5a9a8a;
+@define-color zen_danger #9a5555;
+
+window.focus-shift {
+  color: @zen_snow;
+  background: @zen_void;
+  font-family: "JetBrainsMono Nerd Font", monospace;
+}
+
+.panel-root {
+  color: @zen_snow;
+  background: @zen_ink;
+  border: 1px solid @zen_mist;
+  border-radius: 2px;
+}
+
+.panel-shell {
+  padding: 18px 20px 15px;
+}
+
+.eyebrow {
+  color: @zen_cloud;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.panel-title {
+  color: @zen_snow;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.controls {
+  margin-top: 5px;
+}
+
+entry.search-entry {
+  min-height: 44px;
+  padding: 0 14px;
+  color: @zen_cloud;
+  caret-color: @zen_accent;
+  background: @zen_void;
+  border: 1px solid @zen_mist;
+  border-radius: 2px;
+  box-shadow: none;
+  transition: 160ms ease;
+}
+
+entry.search-entry:focus,
+entry.search-entry:focus-within {
+  color: @zen_snow;
+  background: @zen_ink;
+  border-color: @zen_accent;
+  outline: none;
+  box-shadow: inset 0 0 0 1px alpha(@zen_accent, 0.4);
+}
+
+entry.search-entry text,
+entry.search-entry text:focus,
+entry.search-entry text:focus-visible {
+  background: transparent;
+  border: none;
+  outline: none;
+  box-shadow: none;
+}
+
+entry.search-entry selection {
+  color: @zen_pure;
+  background: @zen_accent;
+}
+
+entry.search-entry image {
+  color: @zen_smoke;
+}
+
+entry.search-entry:focus image,
+entry.search-entry:focus-within image {
+  color: @zen_accent;
+}
+
+button.icon-button {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+  color: @zen_smoke;
+  background: @zen_ink;
+  border: 1px solid @zen_mist;
+  border-radius: 2px;
+  box-shadow: none;
+  transition: 150ms ease;
+}
+
+button.icon-button:hover {
+  color: @zen_snow;
+  background: @zen_stone;
+  border-color: @zen_ash;
+}
+
+button.icon-button:focus {
+  color: @zen_pure;
+  background: @zen_stone;
+  border-color: @zen_accent;
+  box-shadow: inset 0 0 0 1px @zen_accent;
+}
+
+button.icon-button:disabled {
+  color: @zen_ash;
+  background: @zen_ink;
+  border-color: @zen_mist;
+  opacity: 0.58;
+}
+
+.count-label {
+  color: @zen_cloud;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}

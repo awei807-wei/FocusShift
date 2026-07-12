@@ -1,0 +1,45 @@
+{
+  "updatedAt": "2026-07-12T11:49:14.629Z",
+  "version": 2,
+  "source": "manual",
+  "originCommand": "",
+  "qaMode": "standard",
+  "qaFocus": [
+    "Quickshell Zen 色板、JetBrains Mono 字体、2px 圆角与 1px 描边映射",
+    "760×680 成功态和搜索态的信息层级、可读性与视觉一致性",
+    "悬停、选中、键盘焦点、禁用、加载、空结果和错误状态",
+    "搜索、刷新、Enter、Escape、点击聚焦行为无回归"
+  ],
+  "ui": {
+    "required": true,
+    "designContract": true,
+    "sourcePriority": [
+      ".helloagents/plans/202607121947_quickshell-ui-alignment/plan.md",
+      ".helloagents/DESIGN.md",
+      "~/.config/quickshell/"
+    ],
+    "styleAdvisor": {
+      "required": false,
+      "reason": "",
+      "focus": []
+    },
+    "visualValidation": {
+      "required": true,
+      "reason": "本次直接改变桌面面板视觉语言，必须在 niri 的实际 Wayland 合成结果中验证。",
+      "screens": [
+        "默认 760×680 Quickshell 风格窗口面板"
+      ],
+      "states": [
+        "窗口列表成功态",
+        "搜索筛选态",
+        "加载、空结果、错误、禁用和键盘焦点状态代码路径"
+      ]
+    }
+  },
+  "advisor": {
+    "required": false,
+    "reason": "",
+    "focus": [],
+    "preferredSources": []
+  }
+}
