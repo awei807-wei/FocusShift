@@ -1,7 +1,9 @@
 use focus_shift::model::{WindowInfo, format_relative_focus_time};
 use gtk::pango::{EllipsizeMode, WrapMode};
 use gtk::prelude::*;
-use gtk::{Align, Box as GtkBox, Image, Label, ListBoxRow, Orientation};
+use gtk::{Align, Box as GtkBox, Label, ListBoxRow, Orientation};
+
+use crate::app_icon;
 
 pub fn build(window: &WindowInfo, rank: usize, now_micros: u64) -> ListBoxRow {
     let row = ListBoxRow::new();
@@ -18,6 +20,16 @@ pub fn build(window: &WindowInfo, rank: usize, now_micros: u64) -> ListBoxRow {
     let content = GtkBox::new(Orientation::Horizontal, 12);
     content.add_css_class("window-row-content");
 
+    let identity = GtkBox::new(Orientation::Horizontal, 0);
+    identity.add_css_class("window-identity");
+
+    let icon_slot = GtkBox::new(Orientation::Vertical, 0);
+    icon_slot.add_css_class("app-icon-slot");
+    icon_slot.set_valign(Align::Fill);
+    icon_slot.set_halign(Align::Center);
+    icon_slot.append(&app_icon::build(window.app_id.as_deref()));
+    identity.append(&icon_slot);
+
     let rank_slot = GtkBox::new(Orientation::Vertical, 0);
     rank_slot.add_css_class("rank-slot");
     rank_slot.set_valign(Align::Fill);
@@ -26,12 +38,8 @@ pub fn build(window: &WindowInfo, rank: usize, now_micros: u64) -> ListBoxRow {
     rank_label.add_css_class("rank-label");
     rank_label.set_valign(Align::Center);
     rank_slot.append(&rank_label);
-    content.append(&rank_slot);
-
-    let icon = Image::from_icon_name("window-symbolic");
-    icon.add_css_class("window-icon");
-    icon.set_valign(Align::Center);
-    content.append(&icon);
+    identity.append(&rank_slot);
+    content.append(&identity);
 
     let text_column = GtkBox::new(Orientation::Vertical, 5);
     text_column.set_hexpand(true);

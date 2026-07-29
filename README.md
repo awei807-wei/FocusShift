@@ -7,6 +7,7 @@ FocusShift 是一个面向 niri 的 Rust/GTK4 窗口切换面板 Demo。它隐�
 - 从 `niri msg --json windows` 读取窗口。
 - 排除 `is_focused=true` 的窗口和 FocusShift 自身 PID。
 - 按 `focus_timestamp` 从最近到最早排序。
+- 根据 App ID 与桌面入口的 `StartupWMClass` 解析系统软件图标，无法匹配时使用通用应用图标。
 - 展示相对聚焦时间、工作区 ID、窗口 ID、标题、App ID 和 PID。
 - 搜索标题、App ID、PID、窗口 ID 和工作区 ID。
 - 聚焦失败时保留面板并显示可操作的错误信息。

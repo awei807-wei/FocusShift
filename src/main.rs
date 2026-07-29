@@ -1,3 +1,4 @@
+mod app_icon;
 mod ui;
 mod window_row;
 

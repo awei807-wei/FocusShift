@@ -49,8 +49,23 @@ row.window-row:focus {
   padding: 11px 13px 11px 0;
 }
 
-.rank-slot {
+.window-identity {
+  min-height: 24px;
+}
+
+.app-icon-slot {
   min-width: 38px;
+  padding: 0 7px;
+}
+
+.app-icon {
+  min-width: 22px;
+  min-height: 22px;
+  color: @zen_smoke;
+}
+
+.rank-slot {
+  min-width: 32px;
   padding-right: 9px;
   border-right: 1px solid @zen_mist;
 }
@@ -76,14 +91,8 @@ row.window-row:focus .rank-slot {
   border-right-color: @zen_ash;
 }
 
-.window-icon {
-  min-width: 20px;
-  min-height: 20px;
-  color: @zen_smoke;
-}
-
-row.window-row:selected .window-icon,
-row.window-row:focus .window-icon {
+row.window-row:selected .app-icon,
+row.window-row:focus .app-icon {
   color: @zen_accent;
 }
 
